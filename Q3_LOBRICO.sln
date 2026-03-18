@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Q3_LOBRICO", "Q3_LOBRICO\Q3_LOBRICO.csproj", "{137C8D55-884D-4956-B837-4791C1D5F064}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{137C8D55-884D-4956-B837-4791C1D5F064}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{137C8D55-884D-4956-B837-4791C1D5F064}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{137C8D55-884D-4956-B837-4791C1D5F064}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{137C8D55-884D-4956-B837-4791C1D5F064}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A87CED77-D04C-4404-836A-9B2FDC546FD7}
+	EndGlobalSection
+EndGlobal

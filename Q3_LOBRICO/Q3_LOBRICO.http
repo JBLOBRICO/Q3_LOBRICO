@@ -1,0 +1,6 @@
+@Q3_LOBRICO_HostAddress = http://localhost:5262
+
+GET {{Q3_LOBRICO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
